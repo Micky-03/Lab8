@@ -1,0 +1,37 @@
+- การเปรียบเทียน String 2 ตัว
+    1. การเปรียบเทียบแบบเอาทุกตัว word1.equals(word2) 
+    2. การเปรียบเทียบแบบไม่สนตัวอักษรพิพ์ใหญ่พิมพ์เล็ก word1.equalsIgnoreCase(word2)
+- Scanner
+    1.sc.hasNext() - ใช่สำหรับรับค่าเข้ามาจนกว่าจะจบข้อมูล
+- String
+    1. val.length() - ใช้สำหรับหาความยาว
+- วิธีรัน
+    1. javac m2_m3/datastruct/*.java (javac ตามด้วยชื่อโฟล์เดอร์และไฟล์) (การสร้าง)
+    2. java m2_m3.app.Lab34_3 (java ตามด้วยชื่อไฟล์) (การรัน)
+    **ต้องรันบนโฟลเดอร์บนสุด
+    **javac m2_m3/*/*.java เพื่อคอมไพล์ทุกอย่างในโฟลเดอร์ย่อยของ m2_m3
+- วิธีรันแบบแยก src , bin
+    1.javac -d bin -sourcepath src src/datastruct/*.java src/Lab/*.java (เปลี่ยนชื่อโฟลเดอร์เอา)
+    2.java -cp bin Lab.Lab5 (เปลี่ยนชื่อโฟลเดอร์เอาและใช้ . Dot)
+- void pointer , Object
+    ในภาษา c
+        - มันคือการประกาศไปก่อนว่าเป็นอะไรก็ได้แล้วตอนปริ้นค่อยใช้ cast operator
+        - void *ptr = &n;
+        - int value = *(int *)ptr
+    ใน java 
+        - เขาเรียก Object ใช้เหมือน void pointer
+        - Object obj = 10;
+        - int value = (int)obj;
+        Generics <T> เป็นการทำให้โค้ดทำงานกับข้อมูลอะไรก็ได้ โดยที่ยังคงความปลอดภัยไว้ครับ
+        EX. 
+            public class NodeTree<T> { // <T> คือบอกว่า Type อะไรก็ได้
+            private T data; // เปลี่ยนจาก int เป็น T
+            private NodeTree<T> left;
+            private NodeTree<T> right;
+
+            public NodeTree(T data) {
+                this.data = data;
+            }
+            }
+
+
